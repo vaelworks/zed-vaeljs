@@ -1,0 +1,14 @@
+name = "VaelJS JavaScript"
+grammar = "javascript"
+path_suffixes = ["vjs"]
+first_line_pattern = "^#!.*\\bvjs(?:-lite)?\\b"
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+
+brackets = [
+    { open = "{", close = "}" },
+    { open = "[", close = "]" },
+    { open = "(", close = ")" },
+]
+
+autoclose = { brackets = true, quotes = true, before_ident = false }

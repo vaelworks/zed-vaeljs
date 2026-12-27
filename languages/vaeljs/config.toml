@@ -1,0 +1,14 @@
+name = "VaelJS TypeScript"
+grammar = "typescript"
+path_suffixes = ["vts"]
+first_line_pattern = "^#!.*\\bvjs(?:-lite)?\\b"
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+
+brackets = [
+    { open = "{", close = "}" },
+    { open = "[", close = "]" },
+    { open = "(", close = ")" },
+]
+
+autoclose = { brackets = true, quotes = true, before_ident = false }

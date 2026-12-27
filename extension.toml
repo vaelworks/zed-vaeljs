@@ -1,0 +1,21 @@
+id = "vaeljs"
+name = "VaelJS"
+version = "0.1.0"
+schema_version = 1
+authors = ["vaelworks"]
+description = "VaelJS (.vts, .vjs) language support and LSP integration for Zed."
+repository = "https://github.com/vaelworks/zed-vaeljs"
+
+[languages.vaeljs_ts]
+name = "VaelJS TypeScript"
+path = "languages/vaeljs/config.toml"
+extensions = ["vts"]
+
+[languages.vaeljs_js]
+name = "VaelJS JavaScript"
+path = "languages/vaeljs-js/config.toml"
+extensions = ["vjs"]
+
+[language_servers.vaeljs-lsp]
+name = "VaelJS Language Server"
+languages = ["VaelJS TypeScript", "VaelJS JavaScript", "TypeScript", "JavaScript"]
