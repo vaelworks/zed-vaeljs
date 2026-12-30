@@ -1,0 +1,13 @@
+[package]
+name = "zed-vaeljs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "VaelJS (.vts, .vjs) language support and LSP integration for Zed"
+repository = "https://github.com/vaelworks/zed-vaeljs"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"
